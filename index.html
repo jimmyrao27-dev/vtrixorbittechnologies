@@ -107,6 +107,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     [hidden] { display: none !important; }
   </style>
 <style>
+    .orbit-brand-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:clamp(82px,12vw,142px);height:clamp(82px,12vw,142px);display:grid;place-items:center;pointer-events:none;filter:drop-shadow(0 8px 22px rgba(29,78,216,.32))}
+    .orbit-brand-mark img{width:100%;height:100%;object-fit:contain}
     .orbit-labels{position:absolute;inset:0;pointer-events:none;z-index:5}
     .orbit-label{position:absolute;padding:8px 13px;border:1px solid rgba(29,78,216,.32);border-radius:999px;background:rgba(255,255,255,.88);color:#123b91;font:600 11px/1.2 system-ui,sans-serif;letter-spacing:.02em;box-shadow:0 8px 26px rgba(29,78,216,.10);backdrop-filter:blur(8px);white-space:nowrap}
     .orbit-label-one{top:17%;left:8%}.orbit-label-two{top:19%;right:8%}
@@ -148,6 +150,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section id="hero" class="relative py-section min-h-[620px] flex flex-col items-center justify-center text-center overflow-hidden border-b border-light-outline-variant bg-light-surface-container-lowest">
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(29,78,216,0.10)_0%,rgba(250,248,255,0)_70%)] pointer-events-none" aria-hidden="true"></div>
       <canvas id="royal-orbit" class="absolute inset-0 w-full h-full pointer-events-none opacity-90" aria-hidden="true"></canvas>
+      <div class="orbit-brand-mark" aria-label="VtrixOrbit Technologies logo">
+        <img src="./vtrixorbit-logo-transparent.png" alt="VtrixOrbit Technologies" />
+      </div>
 
       <div class="orbit-labels" aria-label="VtrixOrbit service satellites">
         <span class="orbit-label orbit-label-one">ERP Implementation</span>
